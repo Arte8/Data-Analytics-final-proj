@@ -3,3 +3,6 @@ numpy==2.3.5
 scikit-learn==1.8.0
 matplotlib==3.10.8
 joblib==1.5.3
+ipykernel==7.4.0
+jupyterlab==4.6.7
+nbconvert==7.17.2
