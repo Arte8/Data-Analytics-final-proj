@@ -111,7 +111,7 @@ Dependency versions are pinned in [`UNSW-NB15_Model/requirements.txt`](UNSW-NB15
 ```text
 .
 ├── README.md
-├── deliverables/                # Submission copies of the report, notebook, and project README
+├── deliverables/                # Index to canonical final submission documents
 └── UNSW-NB15_Model/
     ├── README.md                 # Detailed setup and technical documentation
     ├── FINAL_ANALYSIS.md         # Full results and interpretation
