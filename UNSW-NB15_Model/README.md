@@ -17,7 +17,7 @@ The project previously recorded checksums for CSVs obtained from the [UNSW-NB15 
 | Training | `UNSW_NB15_training-set.csv` | 175,341 | `0ebd9eb06d53ae223fbe7948737985e851e00e9c20140508d653de4b1655fdd6` | `bec7dd5ec88dc2a0ccc7a07879d338395ed7421750f675fd0339e07dfe0648fa` |
 | Testing | `UNSW_NB15_testing-set.csv` | 82,332 | `7ec02e7e44d72bd265716b33fda0c7f2188b658e3a4ae1aa2c4b306134cd818c` | `734fe6642edf758f7c94d7d9149426b49d202fe8e7bf0bef47392489c3c0a559` |
 
-These are byte-level checksum discrepancies; their cause has not been established. The documented row counts identify the split mapping used in this project. The dataset files were not changed to reconcile the hashes.
+The discrepancy is explained exclusively by line endings: the checked-in CSVs use LF, and replacing LF with CRLF in memory produces the previously recorded SHA-256 exactly. The normalized files are not written back; the dataset files remain unchanged. The documented row counts identify the split mapping used in this project.
 
 ## Installation
 

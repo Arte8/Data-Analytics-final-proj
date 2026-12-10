@@ -11,6 +11,8 @@ This analysis uses the UNSW-NB15 benchmark split included with the project: 175,
 
 The testing split has 13.00 percentage points lower malicious prevalence than training. This prevalence shift matters when interpreting precision and the number of alerts.
 
+The checksum difference is exclusively due to line endings. The checked-in LF files hash to `0ebd9eb06d53ae223fbe7948737985e851e00e9c20140508d653de4b1655fdd6` (training) and `7ec02e7e44d72bd265716b33fda0c7f2188b658e3a4ae1aa2c4b306134cd818c` (testing). Converting LF to CRLF in memory yields the previously documented hashes `bec7dd5ec88dc2a0ccc7a07879d338395ed7421750f675fd0339e07dfe0648fa` and `734fe6642edf758f7c94d7d9149426b49d202fe8e7bf0bef47392489c3c0a559`, respectively. The dataset files were not modified.
+
 ## Statistical and EDA findings
 
 - No missing cells were found in either dataset file. There were no repeated complete rows within either split.

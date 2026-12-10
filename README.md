@@ -41,7 +41,7 @@ The project uses the documented UNSW-NB15 split: **175,341 training records** an
 | Training | 56,000 | 119,341 | 68.06% |
 | Testing | 37,000 | 45,332 | 55.06% |
 
-The test split has 13 percentage points lower malicious prevalence than training. In addition, **35,499 test rows (43.12%)** share an exact seven-feature vector with at least one training row. The data and checksum discrepancy are documented in the [technical README](UNSW-NB15_Model/README.md).
+The test split has 13 percentage points lower malicious prevalence than training. In addition, **35,499 test rows (43.12%)** share an exact seven-feature vector with at least one training row. The checksum discrepancy is exclusively due to LF versus CRLF line endings: in-memory CRLF normalization reproduces the previously documented hashes. The CSV files are unchanged; details are in the [technical README](UNSW-NB15_Model/README.md).
 
 The official dataset description and published split sizes are available from the [UNSW-NB15 project page](https://research.unsw.edu.au/projects/unsw-nb15-dataset).
 
@@ -91,7 +91,7 @@ The repository includes these existing figures:
 
 **Test model comparison and Random Forest confusion matrix.** This figure summarizes test AP and FPR and shows the Random Forest confusion counts at 0.50.
 
-![Held-out test comparison and Random Forest confusion matrix](UNSW-NB15_Model/results-rerun/test_results.png)
+![Held-out test comparison and Random Forest confusion matrix](UNSW-NB15_Model/results/test_results.png)
 
 The executed notebook also contains both models’ confusion matrices, ROC and precision-recall curves, and validation-only threshold curves.
 
@@ -111,6 +111,7 @@ Dependency versions are pinned in [`UNSW-NB15_Model/requirements.txt`](UNSW-NB15
 ```text
 .
 ├── README.md
+├── deliverables/                # Submission copies of the report, notebook, and project README
 └── UNSW-NB15_Model/
     ├── README.md                 # Detailed setup and technical documentation
     ├── FINAL_ANALYSIS.md         # Full results and interpretation
@@ -118,8 +119,7 @@ Dependency versions are pinned in [`UNSW-NB15_Model/requirements.txt`](UNSW-NB15
     ├── unsw_model.py             # Standalone training and evaluation script
     ├── requirements.txt          # Pinned Python dependencies
     ├── benchmark-data/           # UNSW-NB15 training and testing CSVs
-    ├── results/                  # Existing script metrics, charts, and model artifact
-    └── results-rerun/            # Existing rerun charts, metrics, and model artifact
+    └── results/                  # Primary and preserved rerun metrics, charts, and model artifacts
 ```
 
 ## 13. Getting Started

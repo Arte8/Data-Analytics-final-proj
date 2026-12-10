@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 from sklearn.metrics import ConfusionMatrixDisplay
 
-results_dir = Path(__file__).resolve().parent / "results-rerun"
+results_dir = Path(__file__).resolve().parent / "results"
 metrics = pd.read_csv(results_dir / "metrics.csv")
 test = metrics.loc[metrics["split"].eq("Test")].set_index("model")
 forest = test.loc["Random forest"]
